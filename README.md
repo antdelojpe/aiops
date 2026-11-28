@@ -4,7 +4,7 @@
 
 ## Posição na trilha
 
-**Trilha 5 de 6.** Pré-requisitos: [Software Engineering](https://github.com/antdelojpe/software-engineering) e [SRE](https://github.com/antdelojpe/site-reliability-engineer). Próxima: [AI Engineer](https://github.com/antdelojpe/ai-engineer).
+**Trilha 5 de 6.** Pré-requisitos: [SRE](https://github.com/antdelojpe/site-reliability-engineer) e [Software Engineering](https://github.com/antdelojpe/software-engineering). Próxima: [AI Engineer](https://github.com/antdelojpe/ai-engineer).
 
 ## Objetivo
 
