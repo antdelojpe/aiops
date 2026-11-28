@@ -2,6 +2,10 @@
 
 > Parte dos meus estudos em plataformas, confiabilidade e IA. Veja o [índice completo](https://github.com/antdelojpe).
 
+## Posição na trilha
+
+**Trilha 5 de 6.** Pré-requisitos: [Software Engineering](https://github.com/antdelojpe/software-engineering) e [SRE](https://github.com/antdelojpe/site-reliability-engineer). Próxima: [AI Engineer](https://github.com/antdelojpe/ai-engineer).
+
 ## Objetivo
 
 Usar dados e IA para reduzir ruído de alertas e acelerar a resposta a incidentes.
